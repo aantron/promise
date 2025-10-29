@@ -3,6 +3,6 @@
   "uncurried": true,
   "namespace": false,
   "sources": [
-    "src/js"
+    "src"
   ]
 }
