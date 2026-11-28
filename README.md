@@ -1,11 +1,4 @@
-# Promise &nbsp;&nbsp;&nbsp; [![NPM link][npm-img]][npm] [![Travis status][travis-img]][travis] [![Coverage][coveralls-img]][coveralls]
-
-[npm]: https://www.npmjs.com/package/reason-promise
-[npm-img]: https://img.shields.io/npm/v/reason-promise
-[travis]: https://travis-ci.org/aantron/promise/branches
-[travis-img]: https://img.shields.io/travis/aantron/promise/master.svg?label=travis
-[coveralls]: https://coveralls.io/github/aantron/promise?branch=master
-[coveralls-img]: https://img.shields.io/coveralls/aantron/promise/master.svg
+# Promise
 
 A lightweight, type-safe binding to JS promises:
 
@@ -49,6 +42,28 @@ In addition:
 
 [bundle-size]: https://travis-ci.org/github/aantron/promise/jobs/700562910#L210
 [native]: https://github.com/aantron/promise/tree/master/src/native
+
+<br>
+
+## Maintenance status
+
+This project is dormant. It is primarily a historical point in the development
+of bindings to Promise in the BuckleScript-based OCaml-to-JS compilers
+(presently [ReScript](https://rescript-lang.org/) and
+[Melange](https://melange.re/)).
+
+Both projects' stdlibs have simpler trivial bindings to Promise, which work for
+most cases because nesting promises in promises is relatively rare.
+
+If you are looking for an up-to-date ReScript version, see
+[DCKT/rescript-promise](https://github.com/DCKT/rescript-promise).
+
+Melange versions are available at
+[davesnx/promise](https://github.com/davesnx/promise) and
+[topagentnetwork/promise](https://github.com/topagentnetwork/promise).
+
+If you positively need the higher type safety offered by the approach in this
+repo, and the code in these forks doesn't serve you, please open an issue!
 
 <br>
 
